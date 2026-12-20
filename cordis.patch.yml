@@ -1,0 +1,29 @@
+# Bounded context compaction.
+#
+# Replaces the compaction backend's `summarize()` hook for every live Agent so a
+# history larger than the model window can still be condensed: the selected span
+# is summarized in window-sized chunks and merged, instead of one replayed call
+# that would itself overflow.
+#
+# `sessions` selects the checkpoint template per session id; every session not
+# listed keeps the shipped engineering checkpoint.
+- insert:
+    - id: context-compaction
+      name: '@local/context-compaction'
+      config:
+        enabled: true
+        defaultStyle: engineering
+        defaultLanguage: auto
+        maxChunkTokens: 120000
+        chunkConcurrency: 3
+        mapOutputTokens: 1600
+        finalOutputTokens: 8000
+        safetyMarginTokens: 4096
+        singleShotRatio: 0.75
+        diagnostics: true
+        selfTest: false
+        # Per-session checkpoint template overrides (optional):
+        # sessions:
+        #   - id: <your-session-id>
+        #     style: narrative
+        #     language: zh

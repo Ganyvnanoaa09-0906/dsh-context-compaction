@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chunked context compaction",
+    "description": "Keeps a conversation working after its history outgrows the model window: when one replayed summary call would itself overflow, the older span is projected to text and condensed in window-sized chunks, merged level by level, then rendered as one checkpoint. Sessions listed in the configuration get a narrative checkpoint that preserves characters, setting and open threads instead of an engineering checklist; every other session keeps the shipped checkpoint.",
+    "detail": "docs/DETAIL.md"
+  }
+}

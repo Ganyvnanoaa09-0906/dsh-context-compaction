@@ -1,0 +1,25 @@
+{
+  "name": "@local/context-compaction",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Bounded map-reduce context compaction: condenses histories larger than the model window, with per-session engineering or narrative checkpoints.",
+  "exports": {
+    ".": "./index.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
