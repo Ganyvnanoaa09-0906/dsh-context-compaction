@@ -17,4 +17,4 @@ See [docs/DETAIL.md](docs/DETAIL.md) for configuration, diagnostics and limits.
 
 ## License
 
-[颠佬公共许可证](LICENSE) — The "Do Whatever The Fuck You Want" Public License (DWTFP-L · Combined Edition). See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE) — the MIT + NO CLAUDE License: MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates. Source-available (not OSI-approved open source). See [LICENSE](LICENSE).
